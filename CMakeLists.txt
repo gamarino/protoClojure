@@ -196,11 +196,12 @@ include_directories(include headers src)
 # -DCMAKE_PREFIX_PATH, or a build tree given with -DprotoIO_DIR), else the
 # sibling source tree ../protoIO built as part of this one. OpenSSL (TLS for
 # sockets and https) comes with protoIO's PUBLIC link interface;
-# dpkg-shlibdeps turns it into the package's libssl dependency. 0.7.1 is the
+# dpkg-shlibdeps turns it into the package's libssl dependency. 0.8.0 is the
 # floor: readBufferedLine (0.2.3), which line-seq and read-line use, and the
-# error kinds Internal, Conflict and DepthLimit that IO.cpp maps (0.5.0); the
-# build was validated on 0.7.1, and protoIO accepts only the same minor.
-find_package(protoIO 0.7.1 CONFIG QUIET)
+# error kinds Internal, Conflict and DepthLimit that IO.cpp maps (0.5.0) are
+# what protoClojure needs, but protoIO accepts only the same minor, and the
+# ecosystem release that ships protoST 0.18.0 installs protoIO 0.8.0.
+find_package(protoIO 0.8.0 CONFIG QUIET)
 if(protoIO_FOUND)
     message(STATUS "protoClojure: installed protoIO ${protoIO_VERSION} from ${protoIO_DIR}")
 elseif(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/../protoIO/CMakeLists.txt")

@@ -9,6 +9,15 @@ remains the first planned release (`docs/ROADMAP.md`).
 
 ## [Unreleased]
 
+### Changed — protoIO floor 0.8.0, 2026-12-23
+
+- The protoIO floor is now 0.8.0 (`find_package(protoIO 0.8.0)`,
+  `docs/INSTALLATION.md`), and CI pins protoIO v0.8.0 (`3f8cf6b`) in `ci.yml` and
+  `cross-platform.yml`. protoClojure calls none of 0.8.0's new API; protoIO's CMake
+  package accepts only the same minor, so a build against an installed protoIO 0.8.0
+  refused the 0.7.1 floor. The floor is for the next ecosystem release, which ships
+  protoST 0.18.0 and protoIO 0.8.0; protoClojure is not released with this change.
+
 ### Fixed — protoIO error kinds Internal, Conflict, DepthLimit, 2026-11-24
 
 - The scheduled CI build (protoIO `main`) failed with `-Werror=switch`: newer protoIO

@@ -24,7 +24,7 @@ dependency on protoCore's own package instead of shipping a copy.
   its install prefix with `-DPROTO_CORE_PREFIX=<prefix>` if it is not in a
   system prefix), installed, with its CMake package configuration. See
   protoCore's `docs/INSTALLATION.md`.
-- **protoIO 0.7.1 or a later 0.7** (the input and output library shared by the protoCore
+- **protoIO 0.8.0 or a later 0.8** (the input and output library shared by the protoCore
   runtimes), either installed (the `protoio-dev` package, or any prefix
   given with `-DCMAKE_PREFIX_PATH`, or a build tree given with
   `-DprotoIO_DIR=<path>/protoIO/build_release`) or checked out next to
