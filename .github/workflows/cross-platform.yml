@@ -27,9 +27,9 @@ concurrency:
 env:
   PROTOCORE_REPO: numaes/protoCore
   PROTOIO_REPO: gamarino/protoIO
-  # protoIO 0.7.1 (tag v0.7.1, ecdfb62), the floor find_package(protoIO 0.7.1) requires;
+  # protoIO 0.8.0 (tag v0.8.0, 3f8cf6b), the floor find_package(protoIO 0.8.0) requires;
   # 0.5.0 added the Error::Kind values Internal, Conflict and DepthLimit that IO.cpp maps
-  PROTOIO_REF: ecdfb62c0e8f174b5b2ef177248e353c52e2bf29
+  PROTOIO_REF: 3f8cf6b3e937109484df2f8d74dd7ba09ab282ff
 
 jobs:
   test:
